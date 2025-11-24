@@ -25,9 +25,9 @@ public class UniversityManagement {
                 System.out.println(student.toString());
             }
 
-            if(person instanceof Faculty){
-                Faculty faculty = (Faculty) person;
+            if(person instanceof Faculty faculty){
                 System.out.println(person);
+                faculty.assignCourse("Probability and Statistics");
             }
 
             System.out.println("--------------------------------------------------");
